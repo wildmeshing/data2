@@ -2,5 +2,5 @@
     "application": "manifold_extraction",
     "input": "../models/double_sphere_hole.msh",
     "tag_selection": "tag_0 | tag_1",
-    "fill_tags": []
+    "fill_tags": ["ambient"]
 }

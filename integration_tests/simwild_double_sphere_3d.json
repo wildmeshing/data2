@@ -15,7 +15,7 @@
   "stop_energy": 10,
   "quality_field": [
     {
-      "tags": "_",
+      "tags": "ambient",
       "quality": 50
     }
   ],
