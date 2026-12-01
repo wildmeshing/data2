@@ -3,7 +3,7 @@
   "operation": "tight_seal_geom",
   "input": ["../models/double_sphere.msh"],
   "num_threads": 0,
-  "tight_seal_geom_input_selection": "!_",
+  "tight_seal_geom_input_selection": "!ambient",
   "tight_seal_geom_fill_selections": ["tag_0 & !tag_1", "tag_1 & !tag_0"],
   "tight_seal_geom_fill_tags": [["tag_0"], ["tag_1"]],
   "tight_seal_geom_distance": 0.35,
